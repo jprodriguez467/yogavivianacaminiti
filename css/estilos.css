@@ -1826,4 +1826,95 @@ p {
   .contenido {
     font-size: 20px;
   }
-}/*# sourceMappingURL=estilos.css.map */
+
+}/*# sourceMappingURL=estilos.css.map *//* Colores y distribución de la página Cursos */
+.pagina-cursos {
+  background: #faf1e6;
+  color: #49362c;
+}
+
+.pagina-cursos .fra {
+  max-width: 1100px;
+  margin: 48px auto 24px;
+  padding: 0 24px;
+  color: #4e2f63;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.25;
+}
+
+.pagina-cursos .conter-999 {
+  width: 100%;
+  height: auto;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.pagina-cursos .cuad {
+  margin: 0;
+  padding-left: 24px;
+  color: #49362c;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.pagina-cursos .cuad li {
+  margin-bottom: 20px;
+}
+
+.pagina-cursos .cuad li::marker {
+  color: #a8542f;
+}
+
+.pagina-cursos .cuad strong {
+  color: #4e2f63;
+}
+
+.pagina-cursos .cuad br {
+  display: none;
+}
+
+.pagina-cursos .card-courses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1100px;
+  margin: 40px auto 64px;
+  padding: 0 24px;
+  gap: 24px;
+}
+
+.pagina-cursos .card-courses .card {
+  max-width: none;
+  background: #fffaf5;
+  border: 1px solid #e4d3c5;
+  box-shadow: 0 8px 24px rgba(78, 47, 99, 0.08);
+}
+
+.pagina-cursos .card::before {
+  background: #a8542f;
+}
+
+.pagina-cursos .card .card-body strong {
+  color: #4e2f63;
+  font-size: 21px;
+}
+
+.pagina-cursos .card .card-text {
+  color: #49362c;
+  text-align: left;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .pagina-cursos .card-courses {
+    grid-template-columns: 1fr;
+  }
+
+  .pagina-cursos .fra {
+    margin-top: 32px;
+  }
+
+  .pagina-cursos .cuad {
+    font-size: 16px;
+  }
+}
